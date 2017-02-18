@@ -9,6 +9,7 @@ All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from befo
 * More stuff (maybe)
 * New objective (as usual)
 * Click modifier buttons (mobile compatibility)
+
 0.5:
 * Saving (export only probably)
 * More Wonderous components
