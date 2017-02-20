@@ -5,9 +5,12 @@ All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from befo
 * Super Plating
 * Format tooltips
 * More stuff (maybe)
-* New objective (as usual)
+* New objective (s!)
 * Click modifier buttons (mobile compatibility)
 * Save place in tier selectors (Basic Vent->Dual Uranium->Basic Vent)
+* Version number
+* Click upgrade
+* No background shiftclick
 
 0.5:
 * Saving (export only probably)
