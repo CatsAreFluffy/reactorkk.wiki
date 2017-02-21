@@ -13,7 +13,7 @@ All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from befo
 * No background shiftclick
 
 0.5:
-* Saving (export only probably)
+* Saving (maybe)
 * Horizontal arrangement of panels (reactor, upgrades, options)
 * Options (always replace depleted cells with shiftclick, shiftclick between types...)
 * More Wonderous components
