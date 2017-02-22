@@ -23,4 +23,5 @@ All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from befo
 0.6:
 * Ultimate components
 * The rest of the Prestige 0 cells
+* Capacitor/plating based vent/inoutlet upgrades
 * More stuff
