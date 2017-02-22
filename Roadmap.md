@@ -13,8 +13,14 @@ All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from befo
 * No background shiftclick
 
 0.5:
-* Saving (maybe)
-* Horizontal arrangement of panels (reactor, upgrades, options)
+* Saving
+* Loading
+* Horizontal arrangement of panels (reactor, upgrades, options) (as if XD)
 * Options (always replace depleted cells with shiftclick, shiftclick between types...)
 * More Wonderous components
 * New objective (maybe two)
+
+0.6:
+* Ultimate components
+* The rest of the Prestige 0 cells
+* More stuff
