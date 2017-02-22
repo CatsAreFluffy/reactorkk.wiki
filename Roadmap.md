@@ -1,4 +1,4 @@
-All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from before, too!)
+All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from before (maybe)
 
 0.4.1:
 * Thorium
@@ -20,8 +20,14 @@ All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from befo
 * More Wonderous components
 * New objective (maybe two)
 
-0.6:
+0.5.1:
 * Ultimate components
 * The rest of the Prestige 0 cells
 * Capacitor/plating based vent/inoutlet upgrades
 * More stuff
+
+0.6:
+* Exotic Particles
+* Protium
+* The cheaper EP upgrades
+* Obviously more stuff
