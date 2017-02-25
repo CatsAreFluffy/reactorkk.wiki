@@ -24,10 +24,10 @@ All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from befo
 * Ultimate components
 * The rest of the Prestige 0 cells
 * Capacitor/plating based vent/inoutlet upgrades
-* More stuff
+* New objective
 
 0.6:
 * Exotic Particles
 * Protium
 * The cheaper EP upgrades
-* Obviously more stuff
+* 3 new objectives
