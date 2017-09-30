@@ -1,4 +1,4 @@
-All roadmaps/changelogs from 0.4.1 onwards will appear here. (And some from before (maybe)
+All changelogs from 0.4.1 onwards will appear here. (And some from before (maybe)
 
 0.4.1:
 * Thorium
