@@ -5,6 +5,8 @@
 * Export reactor config
 * ATOBed saves
 * Monastium, Kymium
+* 2-tier cell selector
+* Selector/button list option
 # Long Term (0.8-1.0)
 * All EP cells
 # Post Release (1.1+)
