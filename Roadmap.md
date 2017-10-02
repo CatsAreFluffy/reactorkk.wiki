@@ -9,6 +9,7 @@
 * Even more EP upgrades
 * Save reactor as image
 * Objectives
+* Clean up large tables
 # Long Term (0.8-1.0)
 * 2-tier cell selector
 * Selector/button list option
