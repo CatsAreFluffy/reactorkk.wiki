@@ -9,13 +9,16 @@
 * Even more EP upgrades
 * Save reactor as image
 * Objectives
-* Clean up large tables
+* Images in selectors
+* Clean up large tables i  code
 # Long Term (0.8-1.0)
 * 2-tier cell selector
 * Selector/button list option
 * All EP cells
 * All the EP upgrades
 * Objectives
+* CSS
+* Tutorial
 # Post Release (1.1+)
 * Value protection
 * Highscores
