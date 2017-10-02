@@ -31,3 +31,7 @@ All changelogs from 0.4.1 onwards will appear here. (And some from before (maybe
 * Protium
 * The cheaper EP upgrades
 * 3 new objectives
+
+0.6a:
+* Autosave
+* Bug fixes
