@@ -10,7 +10,7 @@
 * Save reactor as image
 * Objectives
 * Images in selectors
-* Clean up large tables i  code
+* Heat bars
 # Long Term (0.8-1.0)
 * 2-tier cell selector
 * Selector/button list option
@@ -19,6 +19,7 @@
 * Objectives
 * CSS
 * Tutorial
+* Clean up large tables in code
 # Post Release (1.1+)
 * Value protection
 * Highscores
